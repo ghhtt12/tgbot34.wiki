@@ -1,0 +1,2 @@
+Welcome to the tgbot34 wiki![Презентация](https://disk.yandex.ru/edit/disk/disk%2F4f35be2afb0a965f%20%281%29.pptx?sk=y2a72e0aea8706eb082bbef6d3570554f)
+Во время создания нашего телеграм бота,мы использовали язык програмирования Python, а так же библиотеку python-telegram-bot.
